@@ -13,5 +13,11 @@
 ## Coding time
 
 <!--START_SECTION:waka-->
-Coding time stats will appear here after WakaTime and the GitHub Actions workflow are set up.
+
+```txt
+Total Time: 0 secs
+
+No activity tracked
+```
+
 <!--END_SECTION:waka-->
