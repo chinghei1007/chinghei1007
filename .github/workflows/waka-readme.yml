@@ -1,0 +1,22 @@
+name: Update coding time
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Daily at 08:00 Hong Kong time (00:00 UTC).
+    - cron: '0 0 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update WakaTime stats
+        # Pin the action to a specific revision.
+        uses: athul/waka-readme@8991b596d85696d98ea96f775390a1bbe266c8c9
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TIME: true
+          SHOW_TOTAL: true
