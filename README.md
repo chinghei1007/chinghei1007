@@ -15,13 +15,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 6 hrs 41 mins
+Total Time: 14 hrs 33 mins
 
-Other        10 hrs 41 mins        ███████████████▒░░░░░░░░░   61.52 %
-Java         2 hrs 56 mins         ████▒░░░░░░░░░░░░░░░░░░░░   16.90 %
-TypeScript   1 hr 11 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.83 %
-Markdown     56 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.39 %
-Git Config   36 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 %
+Java         4 hrs 45 mins         ███████▓░░░░░░░░░░░░░░░░░   31.20 %
+Python       3 hrs 16 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.46 %
+HTML         2 hrs 11 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   14.33 %
+TypeScript   1 hr 50 mins          ███░░░░░░░░░░░░░░░░░░░░░░   12.04 %
+Markdown     56 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.14 %
 ```
 
 <!--END_SECTION:waka-->
