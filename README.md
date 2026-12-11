@@ -8,7 +8,7 @@
 ![Commits by language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chinghei1007&theme=github_light)
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chinghei1007&theme=github_light)
-![Commit activity by hour, Hong Kong time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chinghei1007&theme=github_dark&timeZone=Asia%2FHong_Kong)
+![Commit activity by hour, Hong Kong time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chinghei1007&theme=github_light&timeZone=Asia%2FHong_Kong)
 
 ## Coding time
 
