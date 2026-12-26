@@ -15,12 +15,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 8 hrs 33 mins
+Total Time: 6 hrs 58 mins
 
-Java              8 hrs 14 mins         ████████████████████████░   96.29 %
-SQL               10 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.13 %
-Markdown          7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.45 %
-Java Properties   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 %
+Java       6 hrs 48 mins         ████████████████████████▒   97.56 %
+Markdown   7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.78 %
+SQL        2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.67 %
 ```
 
 <!--END_SECTION:waka-->
